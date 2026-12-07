@@ -6,6 +6,7 @@ import androidx.room.Insert
 import androidx.room.Query
 import androidx.room.TypeConverters
 import androidx.room.Update
+import androidx.room.Upsert
 import java.util.UUID
 
 @Dao
@@ -17,9 +18,8 @@ interface CrimeDao {
     @Query("SELECT * FROM crime WHERE id = :id")
     fun getCrime(id: UUID): Crime
 
-    @Update
-    fun updateCrime(crime: Crime)
+    @Upsert
+    fun upsertCrime(crime: Crime)
 
-    @Insert
-    fun addCrime(crime: Crime)
+
 }

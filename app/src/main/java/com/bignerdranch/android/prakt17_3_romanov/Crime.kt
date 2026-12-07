@@ -11,5 +11,6 @@ data class Crime(@PrimaryKey var id: UUID = UUID.randomUUID(),
     var date: Date = Date(),
     var isSolved: Boolean = false,
     var suspect: String = "",
-    var suspectPhoneId: String = "")
+    var suspectPhoneId: String = "",
+    var category: String = "administrative")
 

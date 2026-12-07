@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">prakt17_3_romanov</string>
+    <string name="app_name">CriminalIntent</string>
     <string name="crime_title_hint">Enter a title for the crime</string>
     <string name="crime_title_label">Title</string>
     <string name="crime_details_label">Details</string>
@@ -17,4 +17,9 @@
     <string name="callSuspect">Call suspect</string>
     <string name="crime_call_no_number">У подозреваемого нет номера телефона</string>
     <string name="crime_call_no_permission">Нужно разрешение на доступ к контактам</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="sort_administrative">по административным</string>
+    <string name="sort_criminal">по уголовным</string>
 </resources>

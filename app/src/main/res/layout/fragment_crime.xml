@@ -22,6 +22,20 @@
         />
 
     <TextView
+        style="?android:listSeparatorTextViewStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Category"
+        />
+
+    <Spinner
+        android:padding="15dp"
+        android:id="@+id/chooseCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+    <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         style="?android:listSeparatorTextViewStyle"
@@ -70,5 +84,23 @@
         android:text="@string/callSuspect"
         android:textAllCaps="true"
         android:id="@+id/call_suspect_btn"
+        android:layout_marginTop="20dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="match_parent"
+        android:layout_height="49dp"
+        android:background="@drawable/button"
+        android:text="Save"
+        android:textAllCaps="true"
+        android:id="@+id/saveBtn"
+        android:layout_marginTop="20dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="match_parent"
+        android:layout_height="49dp"
+        android:background="@drawable/button"
+        android:text="Back"
+        android:textAllCaps="true"
+        android:id="@+id/backBtn"
         android:layout_marginTop="20dp"/>
 </LinearLayout>
